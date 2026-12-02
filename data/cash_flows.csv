@@ -1533,3 +1533,8 @@ F-GRO-20261124-521,2026-11-24,growth,dividend,42960.00,COST,1432 units x $30.000
 F-CON-20261127-422,2026-11-27,conservative_income,dividend,1264.69,NEE,2030 units x $0.6230,simulated
 F-EQU-20261127-461,2026-11-27,equity_income,dividend,5058.76,NEE,8120 units x $0.6230,simulated
 F-EQU-20261130-462,2026-11-30,equity_income,dividend,2955.91,O,10788 units x $0.2740,simulated
+F-CON-20261201-423,2026-12-01,conservative_income,dividend,1107.17,KO,2089 units x $0.5300,simulated
+F-CON-20261201-424,2026-12-01,conservative_income,dividend,810.60,MCD,420 units x $1.9300,simulated
+F-CON-20261201-425,2026-12-01,conservative_income,withdrawal,-25000.00,,Monthly income distribution to client,simulated
+F-EQU-20261201-463,2026-12-01,equity_income,dividend,4712.76,KO,8892 units x $0.5300,simulated
+F-EQU-20261201-464,2026-12-01,equity_income,withdrawal,-45000.00,,Monthly income distribution to client,simulated
