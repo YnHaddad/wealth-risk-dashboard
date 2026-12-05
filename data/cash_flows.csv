@@ -1538,3 +1538,5 @@ F-CON-20261201-424,2026-12-01,conservative_income,dividend,810.60,MCD,420 units 
 F-CON-20261201-425,2026-12-01,conservative_income,withdrawal,-25000.00,,Monthly income distribution to client,simulated
 F-EQU-20261201-463,2026-12-01,equity_income,dividend,4712.76,KO,8892 units x $0.5300,simulated
 F-EQU-20261201-464,2026-12-01,equity_income,withdrawal,-45000.00,,Monthly income distribution to client,simulated
+F-CON-20261204-426,2026-12-04,conservative_income,dividend,1219.52,PEP,824 units x $1.4800,simulated
+F-EQU-20261204-465,2026-12-04,equity_income,dividend,6738.44,PEP,4553 units x $1.4800,simulated
