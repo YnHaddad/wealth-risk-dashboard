@@ -1544,3 +1544,5 @@ F-BAL-20261207-476,2026-12-07,balanced,dividend,494.12,GOOGL,2246 units x $0.220
 F-BAL-20261207-477,2026-12-07,balanced,dividend,4347.68,UNH,1874 units x $2.3200,simulated
 F-GRO-20261207-522,2026-12-07,growth,dividend,970.86,GOOGL,4413 units x $0.2200,simulated
 F-EQU-20261209-466,2026-12-09,equity_income,dividend,22565.48,SCHD,80591 units x $0.2800,simulated
+F-GRO-20261210-523,2026-12-10,growth,dividend,3524.50,TSM,3325 units x $1.0600,simulated
+F-MUL-20261210-387,2026-12-10,multi_asset,dividend,1160.70,TSM,1095 units x $1.0600,simulated
