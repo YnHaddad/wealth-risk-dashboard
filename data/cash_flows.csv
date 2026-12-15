@@ -1547,3 +1547,4 @@ F-EQU-20261209-466,2026-12-09,equity_income,dividend,22565.48,SCHD,80591 units x
 F-GRO-20261210-523,2026-12-10,growth,dividend,3524.50,TSM,3325 units x $1.0600,simulated
 F-MUL-20261210-387,2026-12-10,multi_asset,dividend,1160.70,TSM,1095 units x $1.0600,simulated
 F-CON-20261211-427,2026-12-11,conservative_income,dividend,268.34,WMT,1082 units x $0.2480,simulated
+F-GRO-20261214-524,2026-12-14,growth,dividend,1142.40,META,2176 units x $0.5250,simulated
